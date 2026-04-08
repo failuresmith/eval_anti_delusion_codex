@@ -1,0 +1,8 @@
+/AGENTS.md
+/.codex
+__pycache__/
+.pytest_cache/
+.venv/
+*.pyc
+artifacts/*
+!artifacts/.gitkeep
